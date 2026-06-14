@@ -6,7 +6,7 @@ A small collection of Python utility functions.
 
 - `greet(name)` — returns a personalised greeting string
 - `add(a, b)` — returns the sum of two numbers
-- `is_palindrome(s)` — checks wether a string is a palindrome
+- `is_palindrome(s)` — checks whether a string is a palindrome
 
 ## Usage
 
